@@ -14,13 +14,13 @@ A small workshop in Kraków with an unusual crew: I set the idea, the look and t
 
 ### Also on the bench
 
-| | |
-|:--|:--|
-| **Onyx Notch** | A tiny notch for the desktop. It stays out of the way until you hover, then slides out with the radar inside. |
-| **Onyx Library** | Fifteen motion components in plain JavaScript with zero dependencies: a torus made of digits, a dotted globe, a receipt that prints itself. The cover above comes from the same family. |
-| **Agent crew** | One message in, a whole team at work: an orchestrator splits the task between a scout, a writer and a director, and nothing goes out without a human yes. |
-| **Scratchy AI** | Photograph a piece of clothing and get what a factory needs: a flat drawing, a tech pack and a size chart. |
-| **Victor** | A parkour runner across the rooftops, right in the browser. Canvas, no engine, one very persistent hunter. |
+<table>
+<tr><td nowrap><b>Onyx Notch</b></td><td>A tiny notch for the desktop. It stays out of the way until you hover, then slides out with the radar inside.</td></tr>
+<tr><td nowrap><b>Onyx Library</b></td><td>Fifteen motion components in plain JavaScript with zero dependencies: a torus made of digits, a dotted globe, a receipt that prints itself. The cover above comes from the same family.</td></tr>
+<tr><td nowrap><b>Agent crew</b></td><td>One message in, a whole team at work: an orchestrator splits the task between a scout, a writer and a director, and nothing goes out without a human yes.</td></tr>
+<tr><td nowrap><b>Scratchy AI</b></td><td>Photograph a piece of clothing and get what a factory needs: a flat drawing, a tech pack and a size chart.</td></tr>
+<tr><td nowrap><b>Victor</b></td><td>A parkour runner across the rooftops, right in the browser. Canvas, no engine, one very persistent hunter.</td></tr>
+</table>
 
 ### House rules
 
