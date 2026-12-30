@@ -2,55 +2,67 @@
   <img src="assets/banner.svg" alt="ONYX: four letters that turn into a radar" width="100%">
 </p>
 
-### Hi, I'm Brayant. This is Onyx Lab.
+### Brayant · Onyx Lab · Kraków
 
-A small workshop in Kraków with an unusual crew: I set the idea, the look and the rules, and a team of AI agents writes, tests and argues with the code. It starts with one sentence and ends with something that runs.
+I build products with a crew of AI agents: I set the direction, the look and the rules, the crew does the work, and checks stand between "done" and actually done. Layer by layer.
 
-The code repositories are private. The pages below explain what each project is, how it works and how far along it really is.
+Two things are in the works. The code is private, the pages below show how each one is built.
 
 <p align="center">
   <a href="projects/onyx-radar.md"><img src="assets/onyx-radar.svg" alt="Onyx Radar: trend radar for X. A live feed of posts taking off, ranked by momentum, with a rewrite engine. In build." width="100%"></a>
 </p>
 
-**[Onyx Radar](projects/onyx-radar.md)** watches the topics you pick and catches a post while it is still climbing, not the day after. You see how fast it moves, who else is talking about it and what people object to. Then a squad of agents helps you say something of your own about it, and a simulator gives an honest range instead of a promise.
+**[Onyx Radar](projects/onyx-radar.md)** catches a post on X while it is still climbing. It ranks topics by speed, shows why something works, helps you write your own take and gives an honest range before you publish.
 
-### Also on the bench
+<p align="center">
+  <a href="projects/gary-payton.md"><img src="assets/gary-payton.svg" alt="Gary Payton: one message goes to a team of agents, and nothing leaves without a yes" width="100%"></a>
+</p>
 
-- **[Scratchy AI](projects/scratchy-ai.md)**: photograph a piece of clothing, get a flat drawing, a tech pack and a size chart.
-- **[Agent crew](projects/agent-crew.md)**: one message in, a whole team at work, and nothing goes out without a human yes.
-- **[Onyx Library](projects/onyx-library.md)**: fifteen motion components in plain JavaScript, zero dependencies.
-- **[Onyx Notch](projects/onyx-notch.md)**: a tiny desktop notch with the radar inside. It hides until you hover.
-- **[Victor](projects/victor.md)**: a rooftop parkour runner in the browser, with one very persistent hunter.
+**[Gary Payton](projects/gary-payton.md)** is the orchestrator behind everything here. One text or voice message in, a team of agents at work, and a person who approves the result.
+
+### How the work moves
+
+```mermaid
+flowchart LR
+  A[Message<br>text or voice] --> B[Orchestrator<br>splits and assigns]
+  B --> C[Tech]
+  B --> D[Content]
+  B --> E[Design]
+  C & D & E --> F{Critic}
+  F -- fail --> B
+  F -- pass --> G[Person says yes]
+  G --> H[Released]
+  F -. lesson .-> I[Rules, skills, tests]
+  I -.-> B
+```
+
+### Under the hood
+
+| | |
+|---|---|
+| **Crew** | 6 standing roles, 21 specialist agents, 29 skills sorted by role |
+| **Checks** | 659 automated tests in the orchestrator, a critic on every task, a scan that keeps keys out of the repository |
+| **Memory** | Failures are written down as lessons, and a lesson is closed only when a file enforces it |
+| **Stack** | TypeScript, Node.js, Express, Electron, WebGL, Canvas, Telegram Bot API, Claude Code |
 
 ### Lab log
 
 <!-- log:start -->
-- **2026-12-29** · Onyx Radar: second server stage written up. Posts can be compared with their author's usual views.
-- **2026-12-29** · Profile: cover, project list and house rules.
-- **2026-12-10** · Scratchy AI: reads sleeves, pockets, hems and zips from the photo. White on white stopped being invisible.
-- **2026-12-09** · Scratchy AI: first photo tracer, smoother outlines for all 28 templates.
-- **2026-12-07** · Agent crew: control panel, weekly plan, voice messages and swappable models.
+- **2026-12-30** · Gary Payton: roles, skills, tools and lessons now live in one map that checks itself.
+- **2026-12-30** · Onyx Lab: a new links page, designed around the same ring of digits, cut into layers.
+- **2026-12-29** · Onyx Radar: a post can be compared with its author's usual views.
+- **2026-12-07** · Gary Payton: control panel, weekly plan, voice messages and swappable models.
 <!-- log:end -->
 
 [Full log](LOG.md)
 
-### House rules
+### Principles
 
 - **A person presses the button.** Agents prepare, people decide.
-- **Simulated data says it is simulated.** No pretty fake numbers.
-- **Official APIs only.** If a platform doesn't offer the door, we don't climb through the window.
-- **One strong effect per screen.** We break this one the most.
+- **Simulated data says it is simulated.**
+- **Official APIs only.**
+- **Whoever made it doesn't check it.**
 
-### Tools on the wall
+### Contact
 
-`JavaScript` `TypeScript` `Node.js` `Express` `Electron` `WebGL` `Canvas 2D` `SVG` `Telegram Bot API` `Claude Code`
-
-### Work with us
-
-Company, investor or fellow builder: [open an issue](https://github.com/blinkonix-crypto/blinkonix-crypto/issues/new) and say which project caught your eye. Knowing a better way to do it counts too. Lab news lives in the [Telegram channel](https://t.me/garrypayton) (in Russian).
-
-<details>
-<summary>What is the O made of?</summary>
-<br>
-Ones and zeros. On the cover the other three letters scatter into digits too, circle around it and turn into a radar. Give it a few seconds, it always finds its way back to the word.
-</details>
+Building something close to this, or want to? [Open an issue](https://github.com/blinkonix-crypto/blinkonix-crypto/issues/new). News from the lab: [Telegram](https://t.me/garrypayton), in Russian.
