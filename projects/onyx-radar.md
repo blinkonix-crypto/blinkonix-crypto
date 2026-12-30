@@ -2,34 +2,47 @@
 
 # Onyx Radar
 
-A trend radar for X, with writing help and a simulator attached.
+**See a trend while it is still small.**
 
-### The problem
+### The question
 
-By the time a post shows up in everyone's feed, the useful moment to answer it has passed. View counts tell you what was big. They don't tell you what is about to be.
+Every feed answers "what is big?" By then the conversation has already happened. The useful question is a different one: *what is about to be big, and do I have anything to say about it?*
 
-### How it works
+### The insight
 
-- **Radar.** You choose topics. The app reads them through the official X API, checks the same posts again and again, and ranks them by views per hour. Open one to see its growth curve, who else is on the trend and how people react. Criticism gets its own list.
-- **Writing help.** A squad of agents with separate jobs (scout, hook writer, rewriter, critic) works towards your own version of the idea.
-- **Notch.** A small panel at the edge of the desktop. It opens on hover and shows the radar without switching windows. It only reads, it never posts.
-- **Simulator.** Before you post, it estimates views and reactions as a range, and says what the range is based on.
+Size is history. Speed is news.
+
+A post with a modest count that keeps climbing tells you more than a giant that has stopped. So the radar looks at the same post again and again, and ranks it by how fast it moves. An ordinary list becomes a map of what is happening right now.
+
+### The logic
 
 ```mermaid
 flowchart LR
-  T[Topics] --> A[Official X API] --> R[Rank by views per hour]
-  R --> W[Why it works] --> Y[Your own version] --> S[Range of outcomes] --> P[You publish]
-  R --> N[Desktop notch]
+  T[Your topics] --> S[Speed<br>what is climbing]
+  S --> W[Reason<br>why it is climbing]
+  W --> V[Voice<br>what you would add]
+  V --> R[Range<br>what may happen]
+  R --> P[You decide]
 ```
 
-### The hard part
+1. **Speed.** Posts come in through the official X API and are measured over time. Each one gets a curve, not just a number.
+2. **Reason.** Who else is on the topic, what people praise, what they argue with. Criticism gets its own list, because that is where the next good post usually hides.
+3. **Voice.** Several agents with different jobs work on your version: one searches, one opens, one rewrites, one objects.
+4. **Range.** A forecast built on comparable posts. It gives a corridor and shows what the corridor is made of.
+5. **You.** Nothing is published until you press the button.
 
-**Help that doesn't copy.** Each rewrite is compared with the source. If more than 40% of its four-word sequences match, it is flagged or written again. Without an AI key the app doesn't fake a post: it hands you an outline with gaps, and a text with open gaps can't be published.
+### Decisions that shaped it
 
-**A forecast that doesn't bluff.** The numbers come from a transparent model built on comparable posts, not from a language model. With few comparables, it says its confidence is low.
+**Inspiration has a border.** Each rewrite is compared with its source phrase by phrase. Too close, and it goes back. The point is to join a conversation, not to repeat it.
 
-### Status
+**The forecast doesn't come from a language model.** A model will always give you a number, and it will always sound sure. Here the number comes from a transparent calculation, and when there is little to compare with, it says so.
 
-In build, version 0.1.0, with more than 60 test files. It runs on your own computer, on Node.js and Express with no build step. Without API keys it works on simulated data, and everything simulated is labelled Demo.
+**Silence is an answer.** No data is never shown as zero. "We don't know" and "nothing happened" are different news.
 
-[Back to the profile](../README.md)
+**The radar goes where you are.** A small notch at the edge of the desktop opens on hover, says what is climbing in one line and gets out of the way.
+
+### Where it stands
+
+In build. It runs end to end on a personal computer, and anything simulated is labelled as simulated.
+
+[← Back](../README.md)

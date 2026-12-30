@@ -5,7 +5,7 @@ What changed, newest first. One line per project per working day, taken from the
 ### 2026-12-30
 
 - **Gary Payton**: roles, agents, skills, tools and lessons moved into one map. A script builds the registry from the real files and fails on drift, dead links or keys. The checker now walks a page the way a visitor would: every button, away and back, double taps, phone width.
-- **Onyx Lab**: a new links page, designed around the ring of digits, cut into layers. Each layer belongs to one link.
+- **Onyx Lab**: one ring of digits that takes a new shape for every idea: a plane, a radar, steps, a globe, a block.
 - **Profile**: narrowed down to the two projects in active work.
 
 ### 2026-12-29

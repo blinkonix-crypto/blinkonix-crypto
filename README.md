@@ -2,67 +2,62 @@
   <img src="assets/banner.svg" alt="ONYX: four letters that turn into a radar" width="100%">
 </p>
 
-### Brayant · Onyx Lab · Kraków
+## I build systems that can explain themselves.
 
-I build products with a crew of AI agents: I set the direction, the look and the rules, the crew does the work, and checks stand between "done" and actually done. Layer by layer.
+I'm Brayant, founder of Onyx Lab in Kraków. I work where AI, product and design meet: I take a messy human problem, find the one question that matters, and build the smallest system that answers it honestly.
 
-Two things are in the works. The code is private, the pages below show how each one is built.
+The code is private. The thinking is here.
 
-<p align="center">
-  <a href="projects/onyx-radar.md"><img src="assets/onyx-radar.svg" alt="Onyx Radar: trend radar for X. A live feed of posts taking off, ranked by momentum, with a rewrite engine. In build." width="100%"></a>
-</p>
-
-**[Onyx Radar](projects/onyx-radar.md)** catches a post on X while it is still climbing. It ranks topics by speed, shows why something works, helps you write your own take and gives an honest range before you publish.
+<br>
 
 <p align="center">
-  <a href="projects/gary-payton.md"><img src="assets/gary-payton.svg" alt="Gary Payton: one message goes to a team of agents, and nothing leaves without a yes" width="100%"></a>
+  <a href="projects/onyx-radar.md"><img src="assets/idea-radar.svg" alt="Growth curve of a trend: Onyx Radar looks at the early part, everyone else sees it at the top" width="100%"></a>
 </p>
 
-**[Gary Payton](projects/gary-payton.md)** is the orchestrator behind everything here. One text or voice message in, a team of agents at work, and a person who approves the result.
+### [Onyx Radar](projects/onyx-radar.md)
 
-### How the work moves
+Attention has a shape. It starts flat, bends, and by the time everybody notices, the interesting part is behind. Most tools measure height. Onyx Radar measures the bend.
 
-```mermaid
-flowchart LR
-  A[Message<br>text or voice] --> B[Orchestrator<br>splits and assigns]
-  B --> C[Tech]
-  B --> D[Content]
-  B --> E[Design]
-  C & D & E --> F{Critic}
-  F -- fail --> B
-  F -- pass --> G[Person says yes]
-  G --> H[Released]
-  F -. lesson .-> I[Rules, skills, tests]
-  I -.-> B
-```
+It finds the posts on X that are gaining speed, works out what makes them move, and helps you answer in your own voice while an answer still matters. **[Read the idea →](projects/onyx-radar.md)**
 
-### Under the hood
+<br>
 
-| | |
+<p align="center">
+  <a href="projects/gary-payton.md"><img src="assets/idea-loop.svg" alt="How work moves: intent, split, build, doubt, a person says yes; a failure comes back as a rule" width="100%"></a>
+</p>
+
+### [Gary Payton](projects/gary-payton.md)
+
+One model is a talented generalist with no memory and too much confidence. An organisation is what you build around it: roles, borders, doubt, and a person who has the last word.
+
+Gary Payton is that organisation. You speak, it understands, delegates, checks and comes back with a result. **[Read the idea →](projects/gary-payton.md)**
+
+<br>
+
+### How I think
+
+| I believe | So the system |
 |---|---|
-| **Crew** | 6 standing roles, 21 specialist agents, 29 skills sorted by role |
-| **Checks** | 659 automated tests in the orchestrator, a critic on every task, a scan that keeps keys out of the repository |
-| **Memory** | Failures are written down as lessons, and a lesson is closed only when a file enforces it |
-| **Stack** | TypeScript, Node.js, Express, Electron, WebGL, Canvas, Telegram Bot API, Claude Code |
+| Direction beats volume | ranks by speed, not by size |
+| Confidence without grounds is noise | gives a range and says what it stands on |
+| Nobody is a fair judge of their own work | never lets the builder sign off |
+| A mistake is only useful once | turns it into a rule before moving on |
+| Help should leave your voice intact | rejects a draft that sounds like its source |
+| Some decisions are not technical | stops and asks a person |
 
-### Lab log
+### In the lab
 
 <!-- log:start -->
-- **2026-12-30** · Gary Payton: roles, skills, tools and lessons now live in one map that checks itself.
-- **2026-12-30** · Onyx Lab: a new links page, designed around the same ring of digits, cut into layers.
+- **2026-12-30** · Gary Payton: the whole system now lives in one map that checks itself.
+- **2026-12-30** · Onyx Lab: one ring of digits that takes a new shape for every idea.
 - **2026-12-29** · Onyx Radar: a post can be compared with its author's usual views.
-- **2026-12-07** · Gary Payton: control panel, weekly plan, voice messages and swappable models.
+- **2026-12-07** · Gary Payton: control panel, voice messages and swappable models.
 <!-- log:end -->
 
-[Full log](LOG.md)
+[All notes](LOG.md)
 
-### Principles
+### Talk to me
 
-- **A person presses the button.** Agents prepare, people decide.
-- **Simulated data says it is simulated.**
-- **Official APIs only.**
-- **Whoever made it doesn't check it.**
+If you are working on a hard version of any of this, [write here](https://github.com/blinkonix-crypto/blinkonix-crypto/issues/new) or join the [Telegram channel](https://t.me/garrypayton) (in Russian).
 
-### Contact
-
-Building something close to this, or want to? [Open an issue](https://github.com/blinkonix-crypto/blinkonix-crypto/issues/new). News from the lab: [Telegram](https://t.me/garrypayton), in Russian.
+<sub>TypeScript · Node.js · Electron · WebGL · Canvas · Claude Code</sub>
