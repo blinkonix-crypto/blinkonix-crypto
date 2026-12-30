@@ -6,21 +6,33 @@
 
 A small workshop in Kraków with an unusual crew: I set the idea, the look and the rules, and a team of AI agents writes, tests and argues with the code. It starts with one sentence and ends with something that runs.
 
+The code repositories are private. The pages below explain what each project is, how it works and how far along it really is.
+
 <p align="center">
-  <img src="assets/onyx-radar.svg" alt="Onyx Radar: trend radar for X. A live feed of posts taking off, ranked by momentum, with a rewrite engine. In build." width="100%">
+  <a href="projects/onyx-radar.md"><img src="assets/onyx-radar.svg" alt="Onyx Radar: trend radar for X. A live feed of posts taking off, ranked by momentum, with a rewrite engine. In build." width="100%"></a>
 </p>
 
-**Onyx Radar** watches the topics you pick and catches a post while it is still climbing, not the day after. You see how fast it moves, who else is talking about it and what people object to. Then a squad of agents helps you say something of your own about it, and a simulator gives an honest range instead of a promise.
+**[Onyx Radar](projects/onyx-radar.md)** watches the topics you pick and catches a post while it is still climbing, not the day after. You see how fast it moves, who else is talking about it and what people object to. Then a squad of agents helps you say something of your own about it, and a simulator gives an honest range instead of a promise.
 
 ### Also on the bench
 
-<table>
-<tr><td nowrap><b>Onyx Notch</b></td><td>A tiny notch for the desktop. It stays out of the way until you hover, then slides out with the radar inside.</td></tr>
-<tr><td nowrap><b>Onyx Library</b></td><td>Fifteen motion components in plain JavaScript with zero dependencies: a torus made of digits, a dotted globe, a receipt that prints itself. The cover above comes from the same family.</td></tr>
-<tr><td nowrap><b>Agent crew</b></td><td>One message in, a whole team at work: an orchestrator splits the task between a scout, a writer and a director, and nothing goes out without a human yes.</td></tr>
-<tr><td nowrap><b>Scratchy AI</b></td><td>Photograph a piece of clothing and get what a factory needs: a flat drawing, a tech pack and a size chart.</td></tr>
-<tr><td nowrap><b>Victor</b></td><td>A parkour runner across the rooftops, right in the browser. Canvas, no engine, one very persistent hunter.</td></tr>
-</table>
+- **[Scratchy AI](projects/scratchy-ai.md)**: photograph a piece of clothing, get a flat drawing, a tech pack and a size chart.
+- **[Agent crew](projects/agent-crew.md)**: one message in, a whole team at work, and nothing goes out without a human yes.
+- **[Onyx Library](projects/onyx-library.md)**: fifteen motion components in plain JavaScript, zero dependencies.
+- **[Onyx Notch](projects/onyx-notch.md)**: a tiny desktop notch with the radar inside. It hides until you hover.
+- **[Victor](projects/victor.md)**: a rooftop parkour runner in the browser, with one very persistent hunter.
+
+### Lab log
+
+<!-- log:start -->
+- **2026-12-29** · Onyx Radar: second server stage written up. Posts can be compared with their author's usual views.
+- **2026-12-29** · Profile: cover, project list and house rules.
+- **2026-12-10** · Scratchy AI: reads sleeves, pockets, hems and zips from the photo. White on white stopped being invisible.
+- **2026-12-09** · Scratchy AI: first photo tracer, smoother outlines for all 28 templates.
+- **2026-12-07** · Agent crew: control panel, weekly plan, voice messages and swappable models.
+<!-- log:end -->
+
+[Full log](LOG.md)
 
 ### House rules
 
@@ -33,9 +45,9 @@ A small workshop in Kraków with an unusual crew: I set the idea, the look and t
 
 `JavaScript` `TypeScript` `Node.js` `Express` `Electron` `WebGL` `Canvas 2D` `SVG` `Telegram Bot API` `Claude Code`
 
-### Build with us
+### Work with us
 
-Most of the code is still private while it grows up. If something here made you curious, or you know a better way to do it, [open an issue](https://github.com/blinkonix-crypto/blinkonix-crypto/issues/new) and say hi. Lab news lives in the [Telegram channel](https://t.me/garrypayton) (in Russian).
+Company, investor or fellow builder: [open an issue](https://github.com/blinkonix-crypto/blinkonix-crypto/issues/new) and say which project caught your eye. Knowing a better way to do it counts too. Lab news lives in the [Telegram channel](https://t.me/garrypayton) (in Russian).
 
 <details>
 <summary>What is the O made of?</summary>
